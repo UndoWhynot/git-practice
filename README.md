@@ -34,7 +34,7 @@ print(add(2, 3))  # 5
 - [Wiki](https://github.com/UndoWhynot/git-practice/wiki)
 - [Changelog](CHANGELOG.md)
 - [API](docs/API.md)
-
+- [Сайт проекта](https://undowhynot.github.io/git-practice/)
 ## Contributing
 
 Предлагайте изменения через Pull Request: создайте ветку, внесите правки,
