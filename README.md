@@ -3,6 +3,7 @@
 ![CI](https://github.com/UndoWhynot/git-practice/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Version](https://img.shields.io/badge/version-1.1.0-green)
+![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 
 Учебный проект по Git и GitHub: ветки, конфликты, CI, документация.
 Внутри маленькая функция add с тестами, которые проверяет GitHub Actions.
